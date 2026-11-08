@@ -1,0 +1,112 @@
+/home/rishikesh-vadlakonda/AIOps/.venv/lib/python3.14/site-packages/mlflow/pyfunc/utils/data_validation.py:187: UserWarning: [33mAdd type hints to the `predict` method to enable data validation and automatic signature inference during model logging. Check https://mlflow.org/docs/latest/model/python_model.html#type-hint-usage-in-pythonmodel for more details.[0m
+  color_warning(
+/home/rishikesh-vadlakonda/AIOps/.venv/lib/python3.14/site-packages/mlflow/pyfunc/utils/data_validation.py:187: UserWarning: [33mAdd type hints to the `predict` method to enable data validation and automatic signature inference during model logging. Check https://mlflow.org/docs/latest/model/python_model.html#type-hint-usage-in-pythonmodel for more details.[0m
+  color_warning(
+promotion_gate(defaults)
+{
+  "criteria": {
+    "mae_gain": true,
+    "latency": true,
+    "rush_slice": true,
+    "rain_slice": true
+  },
+  "promote": true,
+  "details": {
+    "mae_gain": {
+      "rel_gain": 0.4894,
+      "min_rel_gain": 0.03,
+      "prod_mae": 11.9553,
+      "cand_mae": 6.1049
+    },
+    "latency": {
+      "cand_p95_ms": 2.326,
+      "max_p95_ms": 10.0
+    },
+    "rush_slice": {
+      "rel_change": -0.564,
+      "max_slice_regression": 0.05,
+      "prod": 19.6799,
+      "cand": 8.5795
+    },
+    "rain_slice": {
+      "rel_change": -0.4592,
+      "max_slice_regression": 0.05,
+      "prod": 11.6227,
+      "cand": 6.2853
+    }
+  },
+  "metrics": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.6799,
+      "mae_rain": 11.6227,
+      "p95_ms": 2.489
+    },
+    "candidate": {
+      "mae": 6.1049,
+      "mae_rush": 8.5795,
+      "mae_rain": 6.2853,
+      "p95_ms": 2.326
+    }
+  },
+  "thresholds": {}
+}
+
+DECISION: PROMOTE candidate
+/home/rishikesh-vadlakonda/AIOps/.venv/lib/python3.14/site-packages/mlflow/pyfunc/utils/data_validation.py:187: UserWarning: [33mAdd type hints to the `predict` method to enable data validation and automatic signature inference during model logging. Check https://mlflow.org/docs/latest/model/python_model.html#type-hint-usage-in-pythonmodel for more details.[0m
+  color_warning(
+/home/rishikesh-vadlakonda/AIOps/.venv/lib/python3.14/site-packages/mlflow/pyfunc/utils/data_validation.py:187: UserWarning: [33mAdd type hints to the `predict` method to enable data validation and automatic signature inference during model logging. Check https://mlflow.org/docs/latest/model/python_model.html#type-hint-usage-in-pythonmodel for more details.[0m
+  color_warning(
+promotion_gate(min_rel_gain=0.6)
+{
+  "criteria": {
+    "mae_gain": false,
+    "latency": true,
+    "rush_slice": true,
+    "rain_slice": true
+  },
+  "promote": false,
+  "details": {
+    "mae_gain": {
+      "rel_gain": 0.4894,
+      "min_rel_gain": 0.6,
+      "prod_mae": 11.9553,
+      "cand_mae": 6.1049
+    },
+    "latency": {
+      "cand_p95_ms": 2.479,
+      "max_p95_ms": 10.0
+    },
+    "rush_slice": {
+      "rel_change": -0.564,
+      "max_slice_regression": 0.05,
+      "prod": 19.6799,
+      "cand": 8.5795
+    },
+    "rain_slice": {
+      "rel_change": -0.4592,
+      "max_slice_regression": 0.05,
+      "prod": 11.6227,
+      "cand": 6.2853
+    }
+  },
+  "metrics": {
+    "prod": {
+      "mae": 11.9553,
+      "mae_rush": 19.6799,
+      "mae_rain": 11.6227,
+      "p95_ms": 2.34
+    },
+    "candidate": {
+      "mae": 6.1049,
+      "mae_rush": 8.5795,
+      "mae_rain": 6.2853,
+      "p95_ms": 2.479
+    }
+  },
+  "thresholds": {
+    "min_rel_gain": 0.6
+  }
+}
+
+DECISION: DO NOT PROMOTE (keep prod)

@@ -1,0 +1,12 @@
+# generated — regenerate with eta_data.py / partB register
+data/
+*.joblib
+mlflow.db
+mlruns/
+mlartifacts/
+
+# python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/

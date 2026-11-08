@@ -1,0 +1,21 @@
+Shadow comparison on 200 identical single-row requests from data/eta_fresh.csv
+  prod      http://127.0.0.1:5101/invocations  -> model_version ['v1']
+  candidate http://127.0.0.1:5102/invocations  -> model_version ['v2']
+
+| metric | value |
+|---|---|
+| (i) mean absolute difference cand vs prod (min) | 9.48 |
+| (ii) % requests with |diff| > 10 min | 35.0 % (70/200) |
+| (iii) prod p95 latency (ms) | 9.8 (p50 7.4) |
+| (iii) candidate p95 latency (ms) | 9.5 (p50 7.3) |
+| max |diff| (min) | 51.7 |
+| prod MAE vs ground truth on these 200 rows | 11.42 |
+| candidate MAE vs ground truth on these 200 rows | 6.11 |
+
+Largest disagreements (top 5):
+     distance_km  n_stops  hour  traffic_index  rain   prod   cand  truth
+124        56.22        9     8          0.854     0  209.8  261.5  277.0
+178        70.56       21    22          0.266     0  266.7  224.4  227.3
+95         42.61        3     9          0.858     0  143.3  180.4  194.9
+36         71.04        7     0          0.155     0  214.4  179.8  176.1
+142        45.91        6     9          0.844     1  178.0  212.4  229.8
